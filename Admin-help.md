@@ -7,9 +7,9 @@ While the JSON Schemas are still in development we need to update them upon ever
    for this your public key has to be part of the `config/authorized_keys/`
 1. To update the JSON Schema files run:
    ```bash
-   curl -s 'http://credreg.net/ctdl/schema/validation/Credential/json?asGroup=true' | jq '.' > fixtures/schemas/credential.json
-   curl -s 'http://credreg.net/ctdl/schema/validation/AssessmentProfile/json?asGroup=true' | jq '.' > fixtures/schemas/assessment_profile.json
-   curl -s 'http://credreg.net/ctdl/schema/validation/LearningOpportunityProfile/json?asGroup=true' | jq '.' > fixtures/schemas/learning_opportunity_profile.json
-   curl -s 'http://credreg.net/ctdl/schema/validation/Agent/json?asGroup=true' | jq '.' > fixtures/schemas/organization.json
+   curl -s 'http://credreg.net/ctdl/schema/validation/Credential/json?asGroup=true' | jq '.' > fixtures/schemas/ce_registry/credential.json
+   curl -s 'http://credreg.net/ctdl/schema/validation/AssessmentProfile/json?asGroup=true' | jq '.' > fixtures/schemas/ce_registry/assessment_profile.json
+   curl -s 'http://credreg.net/ctdl/schema/validation/LearningOpportunityProfile/json?asGroup=true' | jq '.' > fixtures/schemas/ce_registry/learning_opportunity_profile.json
+   curl -s 'http://credreg.net/ctdl/schema/validation/Agent/json?asGroup=true' | jq '.' > fixtures/schemas/ce_registry/organization.json
    ```
    Note that we use [`jq`](https://stedolan.github.io/jq/) to format the JSON in this example.
